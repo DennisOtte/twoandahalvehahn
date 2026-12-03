@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>twoandahalvehahn – Biertalk, Quatsch & Köllefornia</title>
+<meta name="description" content="twoandahalvehahn – der Bier-Podcast aus Köln. Biertalk, Quatsch und Köllefornia. Neue Folge alle 2 Wochen.">
+<meta property="og:title" content="twoandahalvehahn">
+<meta property="og:description" content="Biertalk | Quatsch | Köllefornia – neue Folge alle 2 Wochen.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#EAA73A">
+<link rel="icon" href="assets/halvehahn.png">
+<link rel="preload" href="assets/fonts/londrina-solid-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav__brand" href="#top" aria-label="Zum Seitenanfang"><img src="assets/halvehahn.png" alt="" width="59" height="63"></a>
+  <ul class="nav__links">
+    <li><a href="#podcast">Podcast</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="sr-only">twoandahalvehahn</h1>
+    <img class="hero__logo" src="assets/logo.svg" alt="Two and a Halve Hahn" width="305" height="500">
+    <p class="hero__claim">Es gibt auch andere tolle Podcasts</p>
+    <p class="hero__hint">Alkohol bewusst genießen!</p>
+  </section>
+
+  <section class="intro">
+    <h2>Biertalk | Quatsch | Köllefornia</h2>
+    <p>Neue Folge alle 2 Wochen</p>
+  </section>
+
+  <section class="player" id="podcast" aria-label="Podcast hören">
+    <div class="consent" id="spotify-consent">
+      <p>Hier läuft unser Podcast über Spotify. Beim Laden des Players werden Daten an Spotify übertragen.</p>
+      <button class="btn btn--gelb" type="button" id="spotify-load">Player laden</button>
+      <small><a href="https://open.spotify.com/show/4mfvXHhAlaYaoSah3welQb" target="_blank" rel="noopener">Oder direkt auf Spotify hören</a> · <a href="datenschutz.html">Datenschutz</a></small>
+    </div>
+  </section>
+
+  <a class="insta" href="https://www.instagram.com/2andahalvehahn/" target="_blank" rel="noopener">
+    <span>FOLGE UNS AUF INSTAGRAM</span>
+    <small>@2andahalvehahn</small>
+  </a>
+
+  <section class="kontakt" id="kontakt">
+    <h2>Schreib uns gerne, wenn du uns was für den Biertalk schicken willst.</h2>
+    <form class="form" id="kontakt-form" novalidate>
+      <div class="form__fields">
+        <label class="sr-only" for="f-name">Name</label>
+        <input id="f-name" name="name" type="text" placeholder="Name" autocomplete="name" required>
+        <label class="sr-only" for="f-mail">Mailadresse</label>
+        <input id="f-mail" name="email" type="email" placeholder="Mailadresse" autocomplete="email" required>
+      </div>
+      <label class="sr-only" for="f-msg">Deine Nachricht an uns</label>
+      <textarea id="f-msg" name="message" placeholder="Deine Nachricht an uns" required></textarea>
+      <button class="btn" type="submit">Abschicken</button>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="form__consent"><input type="checkbox" name="datenschutz" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Nachricht verwendet werden. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</span></label>
+      <p class="form__status" id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="impressum.html">Impressum</a>
+  <img src="assets/halvehahn.png" alt="" width="21" height="23">
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
