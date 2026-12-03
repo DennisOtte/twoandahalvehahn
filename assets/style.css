@@ -35,9 +35,28 @@ img{display:block;max-width:100%}
 .intro p{font-size:clamp(46px,6.95vw,100px);color:var(--schaum)}
 
 /* Player */
-.player{scroll-margin-top:24px;max-width:640px;margin:44px auto 0;padding:0 20px}
+.duo{max-width:1420px;margin:44px auto 0;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,76px);align-items:stretch}
+.player{scroll-margin-top:24px;min-width:0}
 .player iframe{display:block;width:100%;border:0;border-radius:12px}
-.consent{background:#1b1b1b;color:var(--weiss);border-radius:12px;padding:32px 28px;text-align:center;min-height:232px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px}
+.consent{background:#1b1b1b;color:var(--weiss);border-radius:12px;padding:32px 28px;text-align:center;height:352px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px}
+
+/* Bierstatistik-Kachel */
+.statistik{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-height:352px;padding:32px 28px;background:var(--schwarz);color:var(--weiss);border-radius:12px;text-align:center;text-decoration:none;transition:transform .2s}
+.statistik:hover,.statistik:focus-visible{transform:translateY(-3px)}
+.statistik:focus-visible{outline:3px solid var(--schwarz);outline-offset:4px}
+.statistik__titel{font-weight:900;font-size:clamp(44px,4.6vw,66px);line-height:.9;text-transform:uppercase;color:var(--schaum)}
+.statistik__text{font-size:clamp(20px,1.9vw,27px);line-height:1.05;max-width:440px}
+.statistik__glaeser{margin-top:18px;overflow:visible}
+.glas{transform-box:fill-box;transform-origin:50% 100%;transition:transform .3s ease}
+.glas--links{transform:rotate(3deg)}
+.glas--rechts{transform:rotate(-3deg)}
+.funken{opacity:0;transform-box:fill-box;transform-origin:50% 100%}
+.statistik:hover .glas--links,.statistik:focus-visible .glas--links{animation:prost-l .7s ease-out forwards}
+.statistik:hover .glas--rechts,.statistik:focus-visible .glas--rechts{animation:prost-r .7s ease-out forwards}
+.statistik:hover .funken,.statistik:focus-visible .funken{animation:funken .7s ease-out forwards}
+@keyframes prost-l{0%{transform:rotate(3deg)}40%{transform:translateX(2px) rotate(10deg)}55%{transform:rotate(5deg)}70%{transform:translateX(1px) rotate(8deg)}100%{transform:rotate(6deg)}}
+@keyframes prost-r{0%{transform:rotate(-3deg)}40%{transform:translateX(-2px) rotate(-10deg)}55%{transform:rotate(-5deg)}70%{transform:translateX(-1px) rotate(-8deg)}100%{transform:rotate(-6deg)}}
+@keyframes funken{0%,30%{opacity:0;transform:scale(.6)}45%{opacity:1;transform:scale(1.2)}100%{opacity:0;transform:scale(1.4)}}
 .consent p{font-size:20px;line-height:1.25;max-width:460px}
 .consent small{font-size:15px;opacity:.75}
 .consent small a{color:var(--gelb)}
@@ -83,10 +102,12 @@ img{display:block;max-width:100%}
   .nav__links a{min-width:0;font-size:21px;padding:5px 12px}
   .hero__claim{font-size:21px;margin-top:28px}
   .form{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
+  .statistik{min-height:280px}
   .form .btn{justify-self:start;width:auto}
   .footer{font-size:21px;flex-wrap:wrap}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
 /* Unterseiten */
 .page{max-width:760px;margin:0 auto;padding:40px 20px 0;font-size:20px;line-height:1.4}

@@ -36,12 +36,36 @@
     <p>Neue Folge alle 2 Wochen</p>
   </section>
 
-  <section class="player" id="podcast" aria-label="Podcast hören">
-    <div class="consent" id="spotify-consent">
-      <p>Hier läuft unser Podcast über Spotify. Beim Laden des Players werden Daten an Spotify übertragen.</p>
-      <button class="btn btn--gelb" type="button" id="spotify-load">Player laden</button>
-      <small><a href="https://open.spotify.com/show/4mfvXHhAlaYaoSah3welQb" target="_blank" rel="noopener">Oder direkt auf Spotify hören</a> · <a href="datenschutz.html">Datenschutz</a></small>
+  <section class="duo" aria-label="Podcast hören und Bierstatistik">
+    <div class="player" id="podcast">
+      <div class="consent" id="spotify-consent">
+        <p>Hier läuft unser Podcast über Spotify. Beim Laden des Players werden Daten an Spotify übertragen.</p>
+        <button class="btn btn--gelb" type="button" id="spotify-load">Player laden</button>
+        <small><a href="https://open.spotify.com/show/4mfvXHhAlaYaoSah3welQb" target="_blank" rel="noopener">Oder direkt auf Spotify hören</a> · <a href="datenschutz.html">Datenschutz</a></small>
+      </div>
     </div>
+
+    <a class="statistik" href="https://dennisotte.github.io/bierstatistik/" target="_blank" rel="noopener">
+      <span class="statistik__titel">Bierstatistik</span>
+      <span class="statistik__text">Hier findest du alle Biere, die wir bisher verkostet und bewertet haben.</span>
+      <svg class="statistik__glaeser" viewBox="0 0 120 90" width="120" height="90" aria-hidden="true">
+        <g class="glas glas--links">
+          <path d="M30 22 L54 22 L51 84 Q51 87 48 87 L36 87 Q33 87 33 84 Z" fill="#EAA73A"/>
+          <path d="M30 22 L54 22 L53.4 34 L30.6 34 Z" fill="#FFF6E3"/>
+          <circle cx="33" cy="22" r="5" fill="#FFF6E3"/><circle cx="41" cy="20" r="6" fill="#FFF6E3"/><circle cx="50" cy="22" r="5" fill="#FFF6E3"/>
+          <rect x="35" y="40" width="3" height="38" rx="1.5" fill="#fff" opacity=".55"/>
+        </g>
+        <g class="glas glas--rechts">
+          <path d="M66 22 L90 22 L87 84 Q87 87 84 87 L72 87 Q69 87 69 84 Z" fill="#EAA73A"/>
+          <path d="M66 22 L90 22 L89.4 34 L66.6 34 Z" fill="#FFF6E3"/>
+          <circle cx="69" cy="22" r="5" fill="#FFF6E3"/><circle cx="77" cy="20" r="6" fill="#FFF6E3"/><circle cx="86" cy="22" r="5" fill="#FFF6E3"/>
+          <rect x="71" y="40" width="3" height="38" rx="1.5" fill="#fff" opacity=".55"/>
+        </g>
+        <g class="funken" stroke="#FFF6E3" stroke-width="3" stroke-linecap="round">
+          <line x1="60" y1="10" x2="60" y2="2"/><line x1="51" y1="12" x2="47" y2="6"/><line x1="69" y1="12" x2="73" y2="6"/>
+        </g>
+      </svg>
+    </a>
   </section>
 
   <a class="insta" href="https://www.instagram.com/2andahalvehahn/" target="_blank" rel="noopener">
