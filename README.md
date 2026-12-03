@@ -7,7 +7,8 @@ Jede Änderung auf dem Branch `main` wird automatisch per FTP zu All-Inkl hochge
 (siehe `.github/workflows/deploy.yml`). Unter „Actions“ siehst du, ob der Upload geklappt hat.
 
 ## Einstellungen
-- Spotify-Player und Kontaktformular: oben in `assets/main.js`
+- Spotify-Player: oben in `assets/main.js`
+- Kontaktformular: `kontakt.php` (schickt an podcast@twoandahalvehahn.de, braucht PHP – läuft bei All-Inkl)
 - Impressum: `impressum.html`
 - Datenschutz: `datenschutz.html`
 

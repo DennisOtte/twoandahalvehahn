@@ -2,11 +2,10 @@
 // Spotify-Show (aus eurem Embed-Code)
 const SPOTIFY_EMBED = "https://open.spotify.com/embed/show/4mfvXHhAlaYaoSah3welQb?utm_source=generator&theme=0";
 
-// Kontaktformular:
-// Variante A (empfohlen): Formspree-Endpoint eintragen, z. B. "https://formspree.io/f/abcdwxyz"
-const FORM_ENDPOINT = "";
-// Variante B (Fallback, wenn FORM_ENDPOINT leer ist): öffnet das Mailprogramm des Besuchers
-const KONTAKT_MAIL = "DEINE-MAIL@BEISPIEL.DE";
+// Kontaktformular: wird über kontakt.php bei All-Inkl verschickt
+const FORM_ENDPOINT = "kontakt.php";
+// Fallback, falls FORM_ENDPOINT leer ist: öffnet das Mailprogramm des Besuchers
+const KONTAKT_MAIL = "podcast@twoandahalvehahn.de";
 /* ========================= */
 
 // Spotify-Player erst nach Klick laden (Datenschutz / Zwei-Klick-Lösung)
